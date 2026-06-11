@@ -2,6 +2,8 @@
 
 A production-grade [Streamlit](https://streamlit.io) application demonstrating **self-healing LLM agents** using the [Agno](https://agno.so) framework. The app showcases 14 real-world scenarios where tool-calling agents detect invalid parameters, raise `RetryAgentRun`, and automatically retry with corrected inputs — **no human intervention required**.
 
+<img width="1741" height="2227" alt="screencapture-localhost-8501-2026-06-12-00_00_48" src="https://github.com/user-attachments/assets/0d351468-7d65-4f88-aad2-73ac99b3b133" />
+
 ## How It Works
 
 1. You configure an LLM provider (Ollama, OpenAI, or any OpenAI-compatible endpoint) in the sidebar
